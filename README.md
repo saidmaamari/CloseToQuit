@@ -33,8 +33,8 @@ You need macOS 13 or later and Apple's free command line tools. If you don't hav
 `xcode-select --install` will offer to install them.
 
 ```sh
-git clone https://github.com/saidmaamari/close-to-quit.git
-cd close-to-quit
+git clone https://github.com/saidmaamari/CloseToQuit.git
+cd CloseToQuit
 ./build.sh
 open ~/Applications/CloseToQuit.app
 ```
